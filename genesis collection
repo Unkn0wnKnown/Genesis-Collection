@@ -1,0 +1,265 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local main = Instance.new("Frame")
+local cop = Instance.new("TextButton")
+local dance = Instance.new("TextButton")
+local cannon = Instance.new("TextButton")
+local title = Instance.new("TextLabel")
+local sniper = Instance.new("TextButton")
+local puppet = Instance.new("TextButton")
+local star = Instance.new("TextButton")
+local neko = Instance.new("TextButton")
+local goner = Instance.new("TextButton")
+local ban = Instance.new("TextButton")
+local neptunian = Instance.new("TextButton")
+local close = Instance.new("TextButton")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+main.Name = "main"
+main.Parent = ScreenGui
+main.BackgroundColor3 = Color3.fromRGB(53, 53, 53)
+main.BorderColor3 = Color3.fromRGB(0, 0, 0)
+main.BorderSizePixel = 0
+main.Position = UDim2.new(0.297363579, 0, 0.285714298, 0)
+main.Size = UDim2.new(0, 203, 0, 300)
+
+cop.Name = "cop"
+cop.Parent = main
+cop.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+cop.BorderColor3 = Color3.fromRGB(0, 0, 0)
+cop.BorderSizePixel = 0
+cop.Position = UDim2.new(0, 0, 0.0766666681, 0)
+cop.Size = UDim2.new(0, 203, 0, 20)
+cop.Font = Enum.Font.SourceSans
+cop.Text = "Good Cop & Bad Cop"
+cop.TextColor3 = Color3.fromRGB(231, 231, 231)
+cop.TextSize = 14.000
+cop.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Good%20Cop%20Bad%20Cop"))()
+end)
+
+
+dance.Name = "dance"
+dance.Parent = main
+dance.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+dance.BorderColor3 = Color3.fromRGB(0, 0, 0)
+dance.BorderSizePixel = 0
+dance.Position = UDim2.new(0, 0, 0.163333327, 0)
+dance.Size = UDim2.new(0, 203, 0, 20)
+dance.Font = Enum.Font.SourceSans
+dance.Text = "Krystal Dance"
+dance.TextColor3 = Color3.fromRGB(231, 231, 231)
+dance.TextSize = 14.000
+dance.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Krystal%20Dance"))()
+end)
+
+cannon.Name = "cannon"
+cannon.Parent = main
+cannon.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+cannon.BorderColor3 = Color3.fromRGB(0, 0, 0)
+cannon.BorderSizePixel = 0
+cannon.Position = UDim2.new(0, 0, 0.346666664, 0)
+cannon.Size = UDim2.new(0, 203, 0, 20)
+cannon.Font = Enum.Font.SourceSans
+cannon.Text = "Lightning Cannon"
+cannon.TextColor3 = Color3.fromRGB(231, 231, 231)
+cannon.TextSize = 14.000
+dance.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Krystal%20Dance"))()
+end)
+
+title.Name = "title"
+title.Parent = main
+title.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+title.BackgroundTransparency = 1.000
+title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+title.BorderSizePixel = 0
+title.Size = UDim2.new(0, 203, 0, 17)
+title.Font = Enum.Font.SourceSans
+title.Text = "Genesis FE Collection"
+title.TextColor3 = Color3.fromRGB(232, 232, 232)
+title.TextSize = 14.000
+
+sniper.Name = "sniper"
+sniper.Parent = main
+sniper.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+sniper.BorderColor3 = Color3.fromRGB(0, 0, 0)
+sniper.BorderSizePixel = 0
+sniper.Position = UDim2.new(0, 0, 0.620000005, 0)
+sniper.Size = UDim2.new(0, 203, 0, 20)
+sniper.Font = Enum.Font.SourceSans
+sniper.Text = "The Sniper"
+sniper.TextColor3 = Color3.fromRGB(231, 231, 231)
+sniper.TextSize = 14.000
+sniper.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Sniper"))()
+end)
+
+puppet.Name = "puppet"
+puppet.Parent = main
+puppet.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+puppet.BorderColor3 = Color3.fromRGB(0, 0, 0)
+puppet.BorderSizePixel = 0
+puppet.Position = UDim2.new(0, 0, 0.713333309, 0)
+puppet.Size = UDim2.new(0, 203, 0, 20)
+puppet.Font = Enum.Font.SourceSans
+puppet.Text = "Puppet Master"
+puppet.TextColor3 = Color3.fromRGB(231, 231, 231)
+puppet.TextSize = 14.000
+
+star.Name = "star"
+star.Parent = main
+star.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+star.BorderColor3 = Color3.fromRGB(0, 0, 0)
+star.BorderSizePixel = 0
+star.Position = UDim2.new(0, 0, 0.529999971, 0)
+star.Size = UDim2.new(0, 203, 0, 20)
+star.Font = Enum.Font.SourceSans
+star.Text = "The Star Glitcher"
+star.TextColor3 = Color3.fromRGB(231, 231, 231)
+star.TextSize = 14.000
+star.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Star%20Glitcher"))()
+end)
+
+neko.Name = "neko"
+neko.Parent = main
+neko.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+neko.BorderColor3 = Color3.fromRGB(0, 0, 0)
+neko.BorderSizePixel = 0
+neko.Position = UDim2.new(0, 0, 0.443333328, 0)
+neko.Size = UDim2.new(0, 203, 0, 20)
+neko.Font = Enum.Font.SourceSans
+neko.Text = "The Neko"
+neko.TextColor3 = Color3.fromRGB(231, 231, 231)
+neko.TextSize = 14.000
+neko.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Star%20Glitcher"))()
+end)
+
+goner.Name = "goner"
+goner.Parent = main
+goner.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+goner.BorderColor3 = Color3.fromRGB(0, 0, 0)
+goner.BorderSizePixel = 0
+goner.Position = UDim2.new(0, 0, 0.25333333, 0)
+goner.Size = UDim2.new(0, 203, 0, 20)
+goner.Font = Enum.Font.SourceSans
+goner.Text = "The Goner"
+goner.TextColor3 = Color3.fromRGB(231, 231, 231)
+goner.TextSize = 14.000
+goner.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Goner"))()
+end)
+
+ban.Name = "ban"
+ban.Parent = main
+ban.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+ban.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ban.BorderSizePixel = 0
+ban.Position = UDim2.new(0, 0, 0.800000012, 0)
+ban.Size = UDim2.new(0, 203, 0, 20)
+ban.Font = Enum.Font.SourceSans
+ban.Text = "Ban hammer"
+ban.TextColor3 = Color3.fromRGB(231, 231, 231)
+ban.TextSize = 14.000
+ban.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Ban%20Hammer"))()
+end)
+
+neptunian.Name = "neptunian"
+neptunian.Parent = main
+neptunian.BackgroundColor3 = Color3.fromRGB(31, 31, 31)
+neptunian.BorderColor3 = Color3.fromRGB(0, 0, 0)
+neptunian.BorderSizePixel = 0
+neptunian.Position = UDim2.new(0, 0, 0.893333316, 0)
+neptunian.Size = UDim2.new(0, 203, 0, 20)
+neptunian.Font = Enum.Font.SourceSans
+neptunian.Text = "Neptunian"
+neptunian.TextColor3 = Color3.fromRGB(231, 231, 231)
+neptunian.TextSize = 14.000
+neptunian.MouseButton1Down:connect(function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Neptunian%20V"))()
+end)
+
+close.Name = "close"
+close.Parent = main
+close.BackgroundColor3 = Color3.fromRGB(33, 33, 33)
+close.BorderColor3 = Color3.fromRGB(0, 0, 0)
+close.BorderSizePixel = 0
+close.Position = UDim2.new(0.866995096, 0, 0, 0)
+close.Size = UDim2.new(0, 21, 0, 17)
+close.Font = Enum.Font.SourceSans
+close.Text = "X"
+close.TextColor3 = Color3.fromRGB(226, 226, 226)
+close.TextSize = 14.000
+
+-- Scripts:
+
+local function JRKKSGH_fake_script() -- close.LocalScript 
+	local script = Instance.new('LocalScript', close)
+
+	local button = script.Parent
+	local gui = button:FindFirstAncestorOfClass("ScreenGui")
+	
+	button.MouseButton1Click:Connect(function()
+		if gui then
+			gui:Destroy()
+		end
+	end)
+	
+end
+coroutine.wrap(JRKKSGH_fake_script)()
+local function HDJIHC_fake_script() -- main.Dragify 
+	local script = Instance.new('LocalScript', main)
+
+	local UserInputService = game:GetService("UserInputService")
+	
+	local gui = script.Parent
+	
+	local dragging
+	local dragInput
+	local dragStart
+	local startPos
+	
+	local function update(input)
+		local delta = input.Position - dragStart
+		gui.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+	
+	gui.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = gui.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	gui.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			update(input)
+		end
+	end)
+end
+coroutine.wrap(HDJIHC_fake_script)()
